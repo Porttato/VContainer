@@ -11,6 +11,8 @@ namespace VContainer
         JetBrains.Annotations.ImplicitUseKindFlags.Access |
         JetBrains.Annotations.ImplicitUseKindFlags.Assign |
         JetBrains.Annotations.ImplicitUseKindFlags.InstantiatedNoFixedConstructorSignature)]
+    // From managed stripping level Medium up, the linker removes attributes that derive from PreserveAttribute.
+    [UnityEngine.Scripting.RequireAttributeUsages]
 #endif
     [AttributeUsage(AttributeTargets.Constructor | AttributeTargets.Method | AttributeTargets.Property | AttributeTargets.Field, AllowMultiple = false, Inherited = true)]
     public class InjectAttribute : PreserveAttribute
